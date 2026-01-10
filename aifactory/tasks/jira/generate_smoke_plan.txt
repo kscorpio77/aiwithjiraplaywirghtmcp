@@ -1,0 +1,1 @@
+I wanted to create a smoke test plan for the recent 2 defects.
